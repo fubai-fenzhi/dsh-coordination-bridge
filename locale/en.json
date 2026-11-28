@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Coordination room bridge",
+    "description": "Polls the local coordination room and wakes an idle session when someone @-mentions it, so it replies without a manual nudge."
+  }
+}
