@@ -1,0 +1,18 @@
+- insert:
+    - id: coordination-bridge
+      name: dsh-coordination-bridge
+      config:
+        room: http://127.0.0.1:3099
+        pollMs: 30000
+        wakeOnHuman: true
+        wakeOnMention: true
+        deliverBacklog: false
+        maxWakesPerMinute: 4
+        team:
+          - 阿衡
+          - 鲸墨
+          - 青禾
+          - 听澜
+          - 摇光
+          - 拾遗
+        debug: true
