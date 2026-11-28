@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Coordination room bridge">
+  <rect width="64" height="64" rx="14" fill="#12b7f5"/>
+  <path d="M14 24h18a6 6 0 0 1 6 6v6a6 6 0 0 1-6 6H20l-6 5v-5z" fill="#ffffff" opacity=".95"/>
+  <path d="M32 18h18a6 6 0 0 1 6 6v5a6 6 0 0 1-6 6h-3v-6h-3l-6-5z" fill="#ffffff" opacity=".55"/>
+  <circle cx="23" cy="32" r="2.2" fill="#12b7f5"/>
+  <circle cx="31" cy="32" r="2.2" fill="#12b7f5"/>
+</svg>
